@@ -62,3 +62,26 @@ html:has(.menu:popover-open) {
 }
 /* PERMET DE DESACTIVER LES ANIMATIONS POUR LES UTILISATEURS QUI LE DEMANDENT il a fallut tapper une commande dans inspecter */
 
+/* Rend les images réactives pour qu'elles s'adaptent à l'écran */
+.media--fullwidth {
+  width: 100%;
+  height: auto;
+}
+
+/* Ajoute l'icône livre devant le h4 du menu */
+nav > h4::before {
+  content: url("../../public/icones/book.svg");
+  margin-right: 8px; /* Optionnel : ajoute un petit espace */
+}
+
+/* Ajoute l'icône sac devant les éléments principaux du menu */
+nav > ul > li > a::before {
+  content: url("../../public/icones/bag-plus.svg");
+  margin-right: 8px;
+}
+
+/* Ajoute l'icône archive devant les sous-éléments (chat 1, chien 1, etc.) */
+nav > ul > li > ul > li > a::before {
+  content: url("../../public/icones/archive.svg");
+  margin-right: 8px;
+}
